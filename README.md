@@ -8,7 +8,7 @@
 
 
 
- #  <center>Hi! I'm Kyros!</center>
+ #  <center>Hola! Soy Kyros!</center>
 
 <p align="center">
   <img src="https://i.pinimg.com/736x/70/60/f5/7060f5c975a2616a2ce3d930716263ed.jpg" width="400">
@@ -20,8 +20,8 @@
 
  
 
-## Nil Santamaria Colom
-###  📚 19 y/o · Learning, coding & exploring new things. 
+##       Alexandre Rodero Alé
+###          📚 18 y/o
 ### 
 #
 
@@ -37,7 +37,7 @@
 <!-- Sobre mi -->
 
 
- # ୨୧・About me
+ # ୨୧・Sobre mi
 
 
 ```cpp
@@ -45,12 +45,12 @@
 using namespace std;
 
 int main() {
-    string name = "Nil";
+    string name = "Alexandre";
     string school = "ENTI Barcelona";
     string language = "C++";
 
     cout << "Welcome to my GitHub!" << endl;
-    cout << "Bombarden ENTI: " << language << endl;
+    cout << "Que viva el mudae: " << language << endl;
 
     return 0;
 }
@@ -59,43 +59,30 @@ int main() {
 <!-- Programacion -->
 
 
-# ⌘・Programming
+# ⌘・Programación
 
 ### C++ 
-<img src="https://i.pinimg.com/736x/07/3f/36/073f367b7656577eb7e0fd2c353f79a9.jpg" width="400">
-
+<p align="center">
+<img src="https://imgs.search.brave.com/-l6hcCexVJq3b6s6rGtW_qOKsoK-ha96tHtfZHFQW-4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYXQt/bWlsay5naXRodWIu/aW8vQW5pbWUtR2ly/bHMtSG9sZGluZy1Q/cm9ncmFtbWluZy1C/b29rcy9zdGF0aWMv/YjdhMDIwM2QwMjhk/NjBlY2Q5NjhmMzI5/YmMzNmVlZTMvYmFh/ZWQvUmVuZ2VfUmVh/ZGluZ19DX1Byb2dy/YW1taW5nX0xhbmd1/YWdlLmpwZw" width="400">
+</p>
 
 <!-- Musica -->
 
-# ♡・Music
+# ♡・Musica
 
 ### Mis gustos musicales!
 
 <p align="center">
-<img src="https://i.pinimg.com/736x/d1/bb/d7/d1bbd71a423b412ac51f841713e39a76.jpg" width="400">
-</p>
+<img src="https://i.pinimg.com/736x/3e/e8/01/3ee801b87d386118060171cced0f827d.jpg" width="400">
+</p> 
 
-
-### ♡ Rock and Roll 
-
-- Nirvana
-- Saurom
-- Mago de Oz 
-- Maldito Records
-- Kaotiko 
-- AC/DC
+- De todo excepto reggeton
 
 
 <!-- Contacto -->
-# ♡・Contact Me
+# ♡・Contactame
 
-### Si necesitas contactar conmigo no dudes en hacerlo a traves de mi Discord o Mail!
-
-
-<a href="mailto:nil.santamaria@estudiant.enti.cat">
-  <img src="https://img.shields.io/badge/Contact%20Me-BEEDBE?style=for-the-badge&logo=gmail&logoColor=242424" alt="Contact Me">
-</a>
+### Si necesitas contactar conmigo no dudes en hacerlo a traves de mi Mail!
 
 
-
-[![Discord Presence](https://lanyard.cnrad.dev/api/843058974119297064?bg=BEEDBE&borderRadius=10px&theme=light&showDisplayName=true)](https://discord.com/users/843058974119297064)
+alexandre.rodero@estudiant.enti.cat
