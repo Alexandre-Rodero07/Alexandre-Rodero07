@@ -11,7 +11,7 @@
  #  <center>Hi! I'm Kyros!</center>
 
 <p align="center">
-  <img src="[https://pin.it/58i3dGG66](https://i.pinimg.com/736x/70/60/f5/7060f5c975a2616a2ce3d930716263ed.jpg)" width="400">
+  <img src="https://i.pinimg.com/736x/70/60/f5/7060f5c975a2616a2ce3d930716263ed.jpg" width="400">
 </p>
 
  <center></center>
